@@ -1,6 +1,6 @@
 /* Dama Holidays — refined forest green and gold luxury travel theme */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
-:root{--ink:#1c2923;--forest:#173d32;--forest-deep:#102b23;--sage:#e9efe8;--cream:#f7f4ec;--paper:#fffefa;--muted:#6b776f;--terra:#c6a15b;--terra-dark:#a9843e;--gold:#e4d1a5;--line:#e8e2d4;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--shadow:0 18px 50px rgba(28,55,46,.09)}
+:root{--ink:#183247;--forest:#123b5d;--forest-deep:#0b2942;--sage:#e5f0f2;--cream:#f3f8f8;--paper:#fffefe;--muted:#647783;--terra:#42a5a5;--terra-dark:#287f83;--gold:#a9d8d8;--line:#dce8eb;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--shadow:0 18px 50px rgba(28,55,46,.09)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:95px}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
@@ -25,15 +25,15 @@ img{max-width:100%;display:block}
 .hero:after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:90px;background:linear-gradient(transparent,rgba(12,37,30,.2))}
 .heroText{padding:95px 0 110px;max-width:1160px}
 .eyebrow{font-size:10px;letter-spacing:.22em;font-weight:800;color:var(--terra);margin:0 0 17px;text-transform:uppercase}
-.hero .eyebrow,.pagehero .eyebrow{color:#e4c98e}
+.hero .eyebrow,.pagehero .eyebrow{color:#9edddd}
 h1,h2,h3{font-family:var(--serif);line-height:1.14;letter-spacing:-.035em;font-weight:600}
 h1{font-size:clamp(52px,7.5vw,88px);margin:0 0 22px;max-width:760px}
 h2{font-size:clamp(34px,4.3vw,51px);margin:0 0 23px}
 h1 em,h2 em{font-weight:500;color:var(--terra);font-style:italic}
 .hero h1 em,.pagehero h1 em{color:#e4c98e}
 .heroText>p:not(.eyebrow){max-width:510px;color:#edf2ed;font-size:16px;line-height:1.85;margin-bottom:25px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--terra);color:white;padding:15px 22px;font:700 11px var(--sans);letter-spacing:.035em;border:0;border-radius:3px;cursor:pointer;box-shadow:0 8px 22px rgba(169,132,62,.18);transition:transform .2s,background .2s,box-shadow .2s}
-.btn:hover{background:var(--terra-dark);transform:translateY(-3px);box-shadow:0 12px 28px rgba(169,132,62,.24)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--terra);color:white;padding:15px 22px;font:700 11px var(--sans);letter-spacing:.035em;border:0;border-radius:3px;cursor:pointer;box-shadow:0 8px 22px rgba(40,127,131,.18);transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{background:var(--terra-dark);transform:translateY(-3px);box-shadow:0 12px 28px rgba(40,127,131,.24)}
 .plain{font-size:11px;font-weight:700;border-bottom:1px solid rgba(255,255,255,.75);padding-bottom:7px;margin-left:8px;color:#fff}
 .section{padding:96px 0}
 .sand{background:var(--cream)}
@@ -45,7 +45,7 @@ h1 em,h2 em{font-weight:500;color:var(--terra);font-style:italic}
 .three{grid-template-columns:repeat(3,1fr)}
 .cards article,.cards blockquote{background:var(--paper);padding:30px 27px;margin:0;border:1px solid rgba(23,61,50,.08);border-radius:8px;box-shadow:0 7px 24px rgba(28,55,46,.035);transition:transform .25s,box-shadow .25s}
 .cards article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-.cards i{font-style:normal;font-size:26px;color:var(--terra);background:#f4ecd9;width:52px;height:52px;display:grid;place-items:center;border-radius:50%}
+.cards i{font-style:normal;font-size:26px;color:var(--terra);background:#e6f3f3;width:52px;height:52px;display:grid;place-items:center;border-radius:50%}
 .cards h3{font-size:21px;margin:18px 0 9px}
 .cards p{font-size:12px;line-height:1.8;color:var(--muted);margin-bottom:0}
 .trips{grid-template-columns:repeat(4,1fr)}
