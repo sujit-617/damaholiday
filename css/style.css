@@ -70,7 +70,7 @@ h1 em,h2 em{font-weight:500;color:var(--terra);font-style:italic}
 footer{background:#102a25;color:#dce5df}
 .wa{position:fixed;right:24px;bottom:24px;background:#20b968;color:#fff;border-radius:50%;width:56px;height:56px;display:grid;place-items:center;font-size:29px;z-index:30;box-shadow:0 8px 24px rgba(12,49,31,.25);transition:transform .2s}
 .wa:hover{transform:translateY(-4px) scale(1.04);color:white}
-.pagehero{min-height:410px;background:linear-gradient(90deg,rgba(15,42,34,.83),rgba(15,42,34,.35)),var(--photo) center/cover;display:flex;align-items:center;color:#fff}
+.pagehero{min-height:410px;background-color:#496b64;background-position:center;background-size:cover;background-repeat:no-repeat;display:flex;align-items:center;color:#fff}
 .pagehero h1{font-size:clamp(46px,6.5vw,72px)}
 .pagehero p:not(.eyebrow){max-width:520px;color:#edf2ed}
 .destinations{grid-template-columns:repeat(3,1fr)}
