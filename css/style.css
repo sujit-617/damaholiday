@@ -21,7 +21,7 @@ img{max-width:100%;display:block}
 .nav .navbtn{background:var(--forest);color:white!important;padding:12px 19px;border-radius:4px}
 .nav .navbtn:hover{background:var(--terra);transform:translateY(-2px)}
 .menu{display:none;border:0;background:var(--sage);color:var(--forest);border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
-.hero{min-height:650px;background:linear-gradient(90deg,rgba(15,42,34,.82) 0%,rgba(15,42,34,.54) 47%,rgba(15,42,34,.08) 100%),url('../assets/images/himachal.jpg') center/cover;display:flex;align-items:center;color:#fff;position:relative;isolation:isolate}
+.hero{min-height:650px;background:linear-gradient(90deg,rgba(15,42,34,.82) 0%,rgba(15,42,34,.54) 47%,rgba(15,42,34,.08) 100%),url('../assets/images/photo-1635262132278-40d2468da96c.jpg') center/cover;display:flex;align-items:center;color:#fff;position:relative;isolation:isolate}
 .hero:after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:90px;background:linear-gradient(transparent,rgba(12,37,30,.2))}
 .heroText{padding:95px 0 110px;max-width:1160px}
 .eyebrow{font-size:10px;letter-spacing:.22em;font-weight:800;color:var(--terra);margin:0 0 17px;text-transform:uppercase}
